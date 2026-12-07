@@ -404,7 +404,7 @@ def card_html(project, site, root_prefix=""):
 
 
 def project_grid(projects, site, root_prefix=""):
-    if not projects: return '<div class="empty">No published projects in this section yet.</div>'
+    if not projects: return '<div class="empty">Explore other areas of the showcase or contact us for more information.</div>'
     return '<div class="grid">'+''.join(card_html(p,site,root_prefix) for p in projects)+'</div>'
 
 
@@ -572,7 +572,7 @@ def build(args):
         if candidate not in homepage_projects:
             homepage_projects.append(candidate)
     content=home_template.replace("{{PROJECT_GRID}}",project_grid(homepage_projects,site,""))
-    page=apply_base(content,site=site,nav=nav,root_prefix="",title=site.get("seo",{}).get("title",site["site_name"]),description=site.get("seo",{}).get("description",""),og_image=base_url+site.get("seo",{}).get("image",""),canonical=base_url+"/",brand_url=site.get("main_site_url","#"),brand_label="Open the Orovian Oasis property intake home page",page_kind="home")
+    page=apply_base(content,site=site,nav=nav,root_prefix="",title=site.get("seo",{}).get("title",site["site_name"]),description=site.get("seo",{}).get("description",""),og_image=base_url+site.get("seo",{}).get("image",""),canonical=base_url+"/",brand_url=site.get("main_site_url","#"),brand_label="Orovian Oasis main website",page_kind="home")
     (out/"index.html").write_text(page,encoding="utf-8")
 
     legal_pages = [
@@ -592,8 +592,8 @@ def build(args):
 
     listing_meta={
         "concept-home":("Concept Homes","Original designs, interactive walkthroughs, floor plans, materials, licensing, and customization."),
-        "transformation":("Transformations","Fix-and-flip projects, rehabs, before-and-after stories, redesigned plans, and project outcomes."),
-        "property":("Properties","Physical properties, availability, galleries, floor plans, virtual tours, and customer-facing actions.")}
+        "transformation":("Transformations","Property transformations, before-and-after comparisons and design possibilities."),
+        "property":("Properties","Property presentations, availability, galleries, floor plans and virtual tours.")}
     listing_template=(WEBSITE/"listing.html").read_text(encoding="utf-8")
     for category,path in CATEGORY_PATHS.items():
         folder=out/path; folder.mkdir(parents=True,exist_ok=True)

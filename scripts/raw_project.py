@@ -831,7 +831,7 @@ def auto_project_from_folder(project_folder: Path) -> tuple[dict[str, Any], list
         "materials": [],
         "deliverables": [
             {"name": "Interactive 3D walkthrough", "included": bool(files["viewer"])},
-            {"name": "Customer-facing floor plans", "included": bool(files["dxfs"])},
+            {"name": "Floor plans", "included": bool(files["dxfs"])},
         ],
         "purchase_options": [],
         "_source": raw_root,

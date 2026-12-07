@@ -31,7 +31,7 @@ phone_href = "tel:+12059028988"
 text_href = "sms:+12059028988"
 email = "OrovianOasis@gmail.com"
 form_endpoint = ""
-inquiry_url = "https://orovianoasis.com"
+inquiry_url = "https://orovianoasis.com/property-intake.html"
 
 [social]
 # Add the complete profile URL for each account. Empty values remain visible as muted placeholders.

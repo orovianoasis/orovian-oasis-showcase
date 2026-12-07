@@ -15,7 +15,7 @@ label = "🏡 Properties"
 url = "/properties/"
 
 [[items]]
-label = "📋 Open Property Intake"
-url = "https://orovianoasis.com"
+label = "Orovian Oasis · Real Estate"
+url = "https://orovianoasis.com/real-estate.html"
 external = true
 class = "nav-intake"
